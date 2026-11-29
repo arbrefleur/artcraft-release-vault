@@ -1,5 +1,209 @@
 [
   {
+    "app": "autocraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "autocraft-4e09273.bundle",
+      "size": 26135357,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/4e09273/autocraft-4e09273.bundle"
+    },
+    "deb": null,
+    "tag": "source/autocraft/4e09273",
+    "version": "4e09273"
+  },
+  {
+    "app": "cadcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "cadcraft-32ad922.bundle",
+      "size": 61884815,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/cadcraft/v0.21.0/cadcraft-32ad922.bundle"
+    },
+    "deb": {
+      "name": "cadcraft-0.21.0-linux-x86_64.deb",
+      "size": 92923668,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/cadcraft/v0.21.0/cadcraft-0.21.0-linux-x86_64.deb"
+    },
+    "tag": "source/cadcraft/v0.21.0",
+    "version": "v0.21.0"
+  },
+  {
+    "app": "craft-common-actions",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "craft-common-actions-e70389b.bundle",
+      "size": 3712846,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/e70389b/craft-common-actions-e70389b.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-common-actions/e70389b",
+    "version": "e70389b"
+  },
+  {
+    "app": "craft-launcher",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "craft-launcher-063340a.bundle",
+      "size": 35751714,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.20.4/craft-launcher-063340a.bundle"
+    },
+    "deb": {
+      "name": "artcraft-launcher-0.20.4-linux-x86_64.deb",
+      "size": 25616098,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.20.4/artcraft-launcher-0.20.4-linux-x86_64.deb"
+    },
+    "tag": "source/craft-launcher/v0.20.4",
+    "version": "v0.20.4"
+  },
+  {
+    "app": "craft-libs",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "craft-libs-27c2cbf.bundle",
+      "size": 222563372,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/27c2cbf/craft-libs-27c2cbf.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-libs/27c2cbf",
+    "version": "27c2cbf"
+  },
+  {
+    "app": "deckcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "deckcraft-b6dd921.bundle",
+      "size": 62133643,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/deckcraft/v0.20.0/deckcraft-b6dd921.bundle"
+    },
+    "deb": {
+      "name": "deckcraft-0.20.0-linux-x86_64.deb",
+      "size": 112844680,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/deckcraft/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb"
+    },
+    "tag": "source/deckcraft/v0.20.0",
+    "version": "v0.20.0"
+  },
+  {
+    "app": "designcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "designcraft-336b668.bundle",
+      "size": 103514822,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/designcraft/v0.22.0/designcraft-336b668.bundle"
+    },
+    "deb": {
+      "name": "designcraft-0.22.0-linux-x86_64.deb",
+      "size": 140833028,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/designcraft/v0.22.0/designcraft-0.22.0-linux-x86_64.deb"
+    },
+    "tag": "source/designcraft/v0.22.0",
+    "version": "v0.22.0"
+  },
+  {
+    "app": "effectcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "effectcraft-0e0d712.bundle",
+      "size": 91350500,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/effectcraft/v0.26.0/effectcraft-0e0d712.bundle"
+    },
+    "deb": {
+      "name": "effectcraft-0.26.0-linux-x86_64.deb",
+      "size": 103839392,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/effectcraft/v0.26.0/effectcraft-0.26.0-linux-x86_64.deb"
+    },
+    "tag": "source/effectcraft/v0.26.0",
+    "version": "v0.26.0"
+  },
+  {
+    "app": "filmcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "filmcraft-99073f6.bundle",
+      "size": 109770056,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/filmcraft/v0.21.0/filmcraft-99073f6.bundle"
+    },
+    "deb": {
+      "name": "filmcraft-0.21.0-linux-x86_64.deb",
+      "size": 123130378,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/filmcraft/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb"
+    },
+    "tag": "source/filmcraft/v0.21.0",
+    "version": "v0.21.0"
+  },
+  {
+    "app": "gridcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "gridcraft-684d86b.bundle",
+      "size": 107544558,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/gridcraft/v0.20.0/gridcraft-684d86b.bundle"
+    },
+    "deb": {
+      "name": "gridcraft-0.20.0-linux-x86_64.deb",
+      "size": 64781604,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/gridcraft/v0.20.0/gridcraft-0.20.0-linux-x86_64.deb"
+    },
+    "tag": "source/gridcraft/v0.20.0",
+    "version": "v0.20.0"
+  },
+  {
+    "app": "lightcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "lightcraft-e4b6735.bundle",
+      "size": 341712704,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/lightcraft/v0.22.0/lightcraft-e4b6735.bundle"
+    },
+    "deb": {
+      "name": "lightcraft-0.22.0-linux-x86_64.deb",
+      "size": 134735976,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/lightcraft/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb"
+    },
+    "tag": "source/lightcraft/v0.22.0",
+    "version": "v0.22.0"
+  },
+  {
+    "app": "soundcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "soundcraft-35dcf1d.bundle",
+      "size": 132422847,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/soundcraft/v0.21.0/soundcraft-35dcf1d.bundle"
+    },
+    "deb": {
+      "name": "soundcraft-0.21.0-linux-x86_64.deb",
+      "size": 30326376,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/soundcraft/v0.21.0/soundcraft-0.21.0-linux-x86_64.deb"
+    },
+    "tag": "source/soundcraft/v0.21.0",
+    "version": "v0.21.0"
+  },
+  {
+    "app": "stencilcraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "stencilcraft-f1e5cd8.bundle",
+      "size": 5398593,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/stencilcraft/f1e5cd8/stencilcraft-f1e5cd8.bundle"
+    },
+    "deb": null,
+    "tag": "source/stencilcraft/f1e5cd8",
+    "version": "f1e5cd8"
+  },
+  {
+    "app": "tokencraft",
+    "archived_at": "2026-11-28T11:01:54Z",
+    "bundle": {
+      "name": "tokencraft-410c35e.bundle",
+      "size": 69034862,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/tokencraft/410c35e/tokencraft-410c35e.bundle"
+    },
+    "deb": null,
+    "tag": "source/tokencraft/410c35e",
+    "version": "410c35e"
+  },
+  {
     "app": "anicraft",
     "archived_at": "2026-11-27T11:32:28Z",
     "bundle": {
@@ -14,30 +218,6 @@
     },
     "tag": "source/anicraft/v0.3.0",
     "version": "v0.3.0"
-  },
-  {
-    "app": "autocraft",
-    "archived_at": "2026-11-27T11:32:28Z",
-    "bundle": {
-      "name": "autocraft-ee72df5.bundle",
-      "size": 21776131,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/ee72df5/autocraft-ee72df5.bundle"
-    },
-    "deb": null,
-    "tag": "source/autocraft/ee72df5",
-    "version": "ee72df5"
-  },
-  {
-    "app": "craft-common-actions",
-    "archived_at": "2026-11-27T11:32:28Z",
-    "bundle": {
-      "name": "craft-common-actions-3fe7aa0.bundle",
-      "size": 3421570,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/3fe7aa0/craft-common-actions-3fe7aa0.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-common-actions/3fe7aa0",
-    "version": "3fe7aa0"
   },
   {
     "app": "craft-contrib",
@@ -64,18 +244,6 @@
     "version": "34ebb97"
   },
   {
-    "app": "craft-libs",
-    "archived_at": "2026-11-27T11:32:28Z",
-    "bundle": {
-      "name": "craft-libs-f83e228.bundle",
-      "size": 214220198,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/f83e228/craft-libs-f83e228.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-libs/f83e228",
-    "version": "f83e228"
-  },
-  {
     "app": "craft-fonts",
     "archived_at": "2026-11-26T11:39:23Z",
     "bundle": {
@@ -88,34 +256,6 @@
     "version": "baf0f2c"
   },
   {
-    "app": "tokencraft",
-    "archived_at": "2026-11-26T11:39:23Z",
-    "bundle": {
-      "name": "tokencraft-06276c9.bundle",
-      "size": 67426983,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/tokencraft/06276c9/tokencraft-06276c9.bundle"
-    },
-    "deb": null,
-    "tag": "source/tokencraft/06276c9",
-    "version": "06276c9"
-  },
-  {
-    "app": "craft-launcher",
-    "archived_at": "2026-11-25T11:52:27Z",
-    "bundle": {
-      "name": "craft-launcher-910beaf.bundle",
-      "size": 35351131,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.20.3/craft-launcher-910beaf.bundle"
-    },
-    "deb": {
-      "name": "artcraft-launcher-0.20.3-linux-x86_64.deb",
-      "size": 18718958,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.20.3/artcraft-launcher-0.20.3-linux-x86_64.deb"
-    },
-    "tag": "source/craft-launcher/v0.20.3",
-    "version": "v0.20.3"
-  },
-  {
     "app": "craft-wiki",
     "archived_at": "2026-11-25T11:52:27Z",
     "bundle": {
@@ -126,22 +266,6 @@
     "deb": null,
     "tag": "source/craft-wiki/72f68ac",
     "version": "72f68ac"
-  },
-  {
-    "app": "deckcraft",
-    "archived_at": "2026-11-25T11:52:27Z",
-    "bundle": {
-      "name": "deckcraft-ab3aaa1.bundle",
-      "size": 60765268,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/deckcraft/v0.19.1/deckcraft-ab3aaa1.bundle"
-    },
-    "deb": {
-      "name": "deckcraft-0.19.1-linux-x86_64.deb",
-      "size": 108054612,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/deckcraft/v0.19.1/deckcraft-0.19.1-linux-x86_64.deb"
-    },
-    "tag": "source/deckcraft/v0.19.1",
-    "version": "v0.19.1"
   },
   {
     "app": "wordcraft",
@@ -170,38 +294,6 @@
     "deb": null,
     "tag": "source/indd-utils/368a72e",
     "version": "368a72e"
-  },
-  {
-    "app": "designcraft",
-    "archived_at": "2026-11-23T14:00:26Z",
-    "bundle": {
-      "name": "designcraft-39651f6.bundle",
-      "size": 94662584,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/designcraft/v0.21.1/designcraft-39651f6.bundle"
-    },
-    "deb": {
-      "name": "designcraft-0.21.1-linux-x86_64.deb",
-      "size": 140461238,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/designcraft/v0.21.1/designcraft-0.21.1-linux-x86_64.deb"
-    },
-    "tag": "source/designcraft/v0.21.1",
-    "version": "v0.21.1"
-  },
-  {
-    "app": "effectcraft",
-    "archived_at": "2026-11-23T14:00:26Z",
-    "bundle": {
-      "name": "effectcraft-86af5cb.bundle",
-      "size": 86508891,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/effectcraft/v0.25.1/effectcraft-86af5cb.bundle"
-    },
-    "deb": {
-      "name": "effectcraft-0.25.1-linux-x86_64.deb",
-      "size": 91868438,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/effectcraft/v0.25.1/effectcraft-0.25.1-linux-x86_64.deb"
-    },
-    "tag": "source/effectcraft/v0.25.1",
-    "version": "v0.25.1"
   },
   {
     "app": "artcraft-services",
@@ -328,22 +420,6 @@
     "version": "b35f491"
   },
   {
-    "app": "cadcraft",
-    "archived_at": "2026-11-11T09:58:21Z",
-    "bundle": {
-      "name": "cadcraft-ca87680.bundle",
-      "size": 50042753,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/cadcraft/v0.20.1/cadcraft-ca87680.bundle"
-    },
-    "deb": {
-      "name": "cadcraft-0.20.1-linux-x86_64.deb",
-      "size": 76474842,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/cadcraft/v0.20.1/cadcraft-0.20.1-linux-x86_64.deb"
-    },
-    "tag": "source/cadcraft/v0.20.1",
-    "version": "v0.20.1"
-  },
-  {
     "app": "craft-anything",
     "archived_at": "2026-11-11T09:58:21Z",
     "bundle": {
@@ -388,54 +464,6 @@
     "version": "v0.18.1"
   },
   {
-    "app": "filmcraft",
-    "archived_at": "2026-11-11T09:58:21Z",
-    "bundle": {
-      "name": "filmcraft-f7db6cd.bundle",
-      "size": 87632725,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/filmcraft/v0.20.1/filmcraft-f7db6cd.bundle"
-    },
-    "deb": {
-      "name": "filmcraft-0.20.1-linux-x86_64.deb",
-      "size": 113697526,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/filmcraft/v0.20.1/filmcraft-0.20.1-linux-x86_64.deb"
-    },
-    "tag": "source/filmcraft/v0.20.1",
-    "version": "v0.20.1"
-  },
-  {
-    "app": "gridcraft",
-    "archived_at": "2026-11-11T09:58:21Z",
-    "bundle": {
-      "name": "gridcraft-37941f0.bundle",
-      "size": 88863323,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/gridcraft/v0.19.1/gridcraft-37941f0.bundle"
-    },
-    "deb": {
-      "name": "gridcraft-0.19.1-linux-x86_64.deb",
-      "size": 53695106,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/gridcraft/v0.19.1/gridcraft-0.19.1-linux-x86_64.deb"
-    },
-    "tag": "source/gridcraft/v0.19.1",
-    "version": "v0.19.1"
-  },
-  {
-    "app": "lightcraft",
-    "archived_at": "2026-11-11T09:58:21Z",
-    "bundle": {
-      "name": "lightcraft-e4dd081.bundle",
-      "size": 225579116,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/lightcraft/v0.21.1/lightcraft-e4dd081.bundle"
-    },
-    "deb": {
-      "name": "lightcraft-0.21.1-linux-x86_64.deb",
-      "size": 124351728,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/lightcraft/v0.21.1/lightcraft-0.21.1-linux-x86_64.deb"
-    },
-    "tag": "source/lightcraft/v0.21.1",
-    "version": "v0.21.1"
-  },
-  {
     "app": "materialcraft",
     "archived_at": "2026-11-11T09:58:21Z",
     "bundle": {
@@ -466,22 +494,6 @@
     },
     "tag": "source/photocraft/v0.23.1",
     "version": "v0.23.1"
-  },
-  {
-    "app": "soundcraft",
-    "archived_at": "2026-11-11T09:58:21Z",
-    "bundle": {
-      "name": "soundcraft-6a0949d.bundle",
-      "size": 123613734,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/soundcraft/v0.20.1/soundcraft-6a0949d.bundle"
-    },
-    "deb": {
-      "name": "soundcraft-0.20.1-linux-x86_64.deb",
-      "size": 22456886,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/soundcraft/v0.20.1/soundcraft-0.20.1-linux-x86_64.deb"
-    },
-    "tag": "source/soundcraft/v0.20.1",
-    "version": "v0.20.1"
   },
   {
     "app": "texturecraft",
