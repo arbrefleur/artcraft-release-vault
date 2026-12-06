@@ -1,27 +1,91 @@
 [
   {
     "app": "autocraft",
-    "archived_at": "2026-12-04T03:44:03Z",
+    "archived_at": "2026-12-05T11:19:18Z",
     "bundle": {
-      "name": "autocraft-cb01330.bundle",
-      "size": 35049464,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/cb01330/autocraft-cb01330.bundle"
+      "name": "autocraft-87af407.bundle",
+      "size": 37931205,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/87af407/autocraft-87af407.bundle"
     },
     "deb": null,
-    "tag": "source/autocraft/cb01330",
-    "version": "cb01330"
+    "tag": "source/autocraft/87af407",
+    "version": "87af407"
   },
   {
     "app": "craft-common-actions",
-    "archived_at": "2026-12-04T03:44:03Z",
+    "archived_at": "2026-12-05T11:19:18Z",
     "bundle": {
-      "name": "craft-common-actions-1525fb5.bundle",
-      "size": 4893809,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/1525fb5/craft-common-actions-1525fb5.bundle"
+      "name": "craft-common-actions-064cfb0.bundle",
+      "size": 5241475,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/064cfb0/craft-common-actions-064cfb0.bundle"
     },
     "deb": null,
-    "tag": "source/craft-common-actions/1525fb5",
-    "version": "1525fb5"
+    "tag": "source/craft-common-actions/064cfb0",
+    "version": "064cfb0"
+  },
+  {
+    "app": "craft-contrib",
+    "archived_at": "2026-12-05T11:19:18Z",
+    "bundle": {
+      "name": "craft-contrib-ab7013e.bundle",
+      "size": 901734,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-contrib/ab7013e/craft-contrib-ab7013e.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-contrib/ab7013e",
+    "version": "ab7013e"
+  },
+  {
+    "app": "craft-font-index",
+    "archived_at": "2026-12-05T11:19:18Z",
+    "bundle": {
+      "name": "craft-font-index-3f2bc24.bundle",
+      "size": 4193758,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-font-index/3f2bc24/craft-font-index-3f2bc24.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-font-index/3f2bc24",
+    "version": "3f2bc24"
+  },
+  {
+    "app": "craft-libs",
+    "archived_at": "2026-12-05T11:19:18Z",
+    "bundle": {
+      "name": "craft-libs-f838f92.bundle",
+      "size": 265977914,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/f838f92/craft-libs-f838f92.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-libs/f838f92",
+    "version": "f838f92"
+  },
+  {
+    "app": "photocraft",
+    "archived_at": "2026-12-05T11:19:18Z",
+    "bundle": {
+      "name": "photocraft-63054d0.bundle",
+      "size": 665230168,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/photocraft/v0.24.1/photocraft-63054d0.bundle"
+    },
+    "deb": {
+      "name": "photocraft-0.24.1-linux-x86_64.deb",
+      "size": 203147712,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/photocraft/v0.24.1/photocraft-0.24.1-linux-x86_64.deb"
+    },
+    "tag": "source/photocraft/v0.24.1",
+    "version": "v0.24.1"
+  },
+  {
+    "app": "tokencraft",
+    "archived_at": "2026-12-05T11:19:18Z",
+    "bundle": {
+      "name": "tokencraft-a3dc1aa.bundle",
+      "size": 70848241,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/tokencraft/a3dc1aa/tokencraft-a3dc1aa.bundle"
+    },
+    "deb": null,
+    "tag": "source/tokencraft/a3dc1aa",
+    "version": "a3dc1aa"
   },
   {
     "app": "craft-launcher-assets",
@@ -34,18 +98,6 @@
     "deb": null,
     "tag": "source/craft-launcher-assets/a73e150",
     "version": "a73e150"
-  },
-  {
-    "app": "craft-libs",
-    "archived_at": "2026-12-04T03:44:03Z",
-    "bundle": {
-      "name": "craft-libs-4f2d265.bundle",
-      "size": 250208784,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/4f2d265/craft-libs-4f2d265.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-libs/4f2d265",
-    "version": "4f2d265"
   },
   {
     "app": "craft-wiki",
@@ -70,18 +122,6 @@
     "deb": null,
     "tag": "source/stencilcraft/5daa1c3",
     "version": "5daa1c3"
-  },
-  {
-    "app": "tokencraft",
-    "archived_at": "2026-12-04T03:44:03Z",
-    "bundle": {
-      "name": "tokencraft-c9c1ba1.bundle",
-      "size": 70669936,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/tokencraft/c9c1ba1/tokencraft-c9c1ba1.bundle"
-    },
-    "deb": null,
-    "tag": "source/tokencraft/c9c1ba1",
-    "version": "c9c1ba1"
   },
   {
     "app": "wordcraft",
@@ -150,18 +190,6 @@
     "deb": null,
     "tag": "source/acadrust/249d4d0",
     "version": "249d4d0"
-  },
-  {
-    "app": "craft-contrib",
-    "archived_at": "2026-12-01T20:07:41Z",
-    "bundle": {
-      "name": "craft-contrib-7165482.bundle",
-      "size": 852374,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-contrib/7165482/craft-contrib-7165482.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-contrib/7165482",
-    "version": "7165482"
   },
   {
     "app": "pdfcraft",
@@ -530,22 +558,6 @@
     },
     "tag": "source/materialcraft/v0.4.1",
     "version": "v0.4.1"
-  },
-  {
-    "app": "photocraft",
-    "archived_at": "2026-11-11T09:58:21Z",
-    "bundle": {
-      "name": "photocraft-7433015.bundle",
-      "size": 563904533,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/photocraft/v0.23.1/photocraft-7433015.bundle"
-    },
-    "deb": {
-      "name": "photocraft-0.23.1-linux-x86_64.deb",
-      "size": 141624678,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/photocraft/v0.23.1/photocraft-0.23.1-linux-x86_64.deb"
-    },
-    "tag": "source/photocraft/v0.23.1",
-    "version": "v0.23.1"
   },
   {
     "app": "texturecraft",
