@@ -1,5 +1,15 @@
 [
   {
+    "archived_at": "2026-12-14T18:08:03Z",
+    "bundle": {
+      "name": "artcraft-services-0ef3220.bundle",
+      "size": 1363643622,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/artcraft-services/0ef3220/artcraft-services-0ef3220.bundle"
+    },
+    "head": "0ef3220",
+    "tag": "source/artcraft-services/0ef3220"
+  },
+  {
     "archived_at": "2026-12-07T12:19:28Z",
     "bundle": {
       "name": "artcraft-services-f08eab6.bundle",
@@ -18,15 +28,5 @@
     },
     "head": "7708b5b",
     "tag": "source/artcraft-services/7708b5b"
-  },
-  {
-    "archived_at": "2026-11-23T11:27:39Z",
-    "bundle": {
-      "name": "artcraft-services-fa0b369.bundle",
-      "size": 1357102917,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/artcraft-services/fa0b369/artcraft-services-fa0b369.bundle"
-    },
-    "head": "fa0b369",
-    "tag": "source/artcraft-services/fa0b369"
   }
 ]
