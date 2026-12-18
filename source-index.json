@@ -1,15 +1,107 @@
 [
   {
     "app": "autocraft",
-    "archived_at": "2026-12-16T13:50:43Z",
+    "archived_at": "2026-12-17T09:04:59Z",
     "bundle": {
-      "name": "autocraft-b0c6e07.bundle",
-      "size": 50125348,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/b0c6e07/autocraft-b0c6e07.bundle"
+      "name": "autocraft-48a5c5e.bundle",
+      "size": 47995067,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/48a5c5e/autocraft-48a5c5e.bundle"
     },
     "deb": null,
-    "tag": "source/autocraft/b0c6e07",
-    "version": "b0c6e07"
+    "tag": "source/autocraft/48a5c5e",
+    "version": "48a5c5e"
+  },
+  {
+    "app": "craft-font-mirror",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "craft-font-mirror-54af554.bundle",
+      "size": 17003908,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-font-mirror/54af554/craft-font-mirror-54af554.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-font-mirror/54af554",
+    "version": "54af554"
+  },
+  {
+    "app": "craft-libs",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "craft-libs-cdd3b8d.bundle",
+      "size": 340945724,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/cdd3b8d/craft-libs-cdd3b8d.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-libs/cdd3b8d",
+    "version": "cdd3b8d"
+  },
+  {
+    "app": "craft-repo-status-app",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "craft-repo-status-app-f78fe9a.bundle",
+      "size": 2992040,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-repo-status-app/f78fe9a/craft-repo-status-app-f78fe9a.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-repo-status-app/f78fe9a",
+    "version": "f78fe9a"
+  },
+  {
+    "app": "egui",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "egui-cabf4c8.bundle",
+      "size": 86083146,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/egui/cabf4c8/egui-cabf4c8.bundle"
+    },
+    "deb": null,
+    "tag": "source/egui/cabf4c8",
+    "version": "cabf4c8"
+  },
+  {
+    "app": "fontcraft",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "fontcraft-a39f4eb.bundle",
+      "size": 5177065,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/fontcraft/v0.1.0/fontcraft-a39f4eb.bundle"
+    },
+    "deb": {
+      "name": "fontcraft-0.1.0-linux-x86_64.deb",
+      "size": 44722350,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/fontcraft/v0.1.0/fontcraft-0.1.0-linux-x86_64.deb"
+    },
+    "tag": "source/fontcraft/v0.1.0",
+    "version": "v0.1.0"
+  },
+  {
+    "app": "loopcraft",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "loopcraft-308cbd3.bundle",
+      "size": 43987596,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/loopcraft/308cbd3/loopcraft-308cbd3.bundle"
+    },
+    "deb": null,
+    "tag": "source/loopcraft/308cbd3",
+    "version": "308cbd3"
+  },
+  {
+    "app": "texturecraft",
+    "archived_at": "2026-12-17T09:04:59Z",
+    "bundle": {
+      "name": "texturecraft-520de81.bundle",
+      "size": 259427357,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/texturecraft/v0.7.4/texturecraft-520de81.bundle"
+    },
+    "deb": {
+      "name": "texturecraft-0.7.4-linux-x86_64.deb",
+      "size": 72881054,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/texturecraft/v0.7.4/texturecraft-0.7.4-linux-x86_64.deb"
+    },
+    "tag": "source/texturecraft/v0.7.4",
+    "version": "v0.7.4"
   },
   {
     "app": "cadcraft",
@@ -40,18 +132,6 @@
     "version": "beb89ae"
   },
   {
-    "app": "craft-libs",
-    "archived_at": "2026-12-16T13:50:43Z",
-    "bundle": {
-      "name": "craft-libs-ff5ef5d.bundle",
-      "size": 339743529,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/ff5ef5d/craft-libs-ff5ef5d.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-libs/ff5ef5d",
-    "version": "ff5ef5d"
-  },
-  {
     "app": "craft-wiki",
     "archived_at": "2026-12-16T13:50:43Z",
     "bundle": {
@@ -74,18 +154,6 @@
     "deb": null,
     "tag": "source/fontcraft/e7cd07b",
     "version": "e7cd07b"
-  },
-  {
-    "app": "loopcraft",
-    "archived_at": "2026-12-16T13:50:43Z",
-    "bundle": {
-      "name": "loopcraft-bff6456.bundle",
-      "size": 42583928,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/loopcraft/bff6456/loopcraft-bff6456.bundle"
-    },
-    "deb": null,
-    "tag": "source/loopcraft/bff6456",
-    "version": "bff6456"
   },
   {
     "app": "stencilcraft",
@@ -264,22 +332,6 @@
     "version": "v0.24.6"
   },
   {
-    "app": "texturecraft",
-    "archived_at": "2026-12-09T15:43:03Z",
-    "bundle": {
-      "name": "texturecraft-7510040.bundle",
-      "size": 47399459,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/texturecraft/v0.7.3/texturecraft-7510040.bundle"
-    },
-    "deb": {
-      "name": "texturecraft-0.7.3-linux-x86_64.deb",
-      "size": 72634560,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/texturecraft/v0.7.3/texturecraft-0.7.3-linux-x86_64.deb"
-    },
-    "tag": "source/texturecraft/v0.7.3",
-    "version": "v0.7.3"
-  },
-  {
     "app": "cpal",
     "archived_at": "2026-12-08T13:50:08Z",
     "bundle": {
@@ -390,18 +442,6 @@
     "deb": null,
     "tag": "source/craft-font-index/3f2bc24",
     "version": "3f2bc24"
-  },
-  {
-    "app": "egui",
-    "archived_at": "2026-12-03T01:14:51Z",
-    "bundle": {
-      "name": "egui-9b9b662.bundle",
-      "size": 84950550,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/egui/9b9b662/egui-9b9b662.bundle"
-    },
-    "deb": null,
-    "tag": "source/egui/9b9b662",
-    "version": "9b9b662"
   },
   {
     "app": "acadrust",
@@ -598,18 +638,6 @@
     "deb": null,
     "tag": "source/harfbuzz/f6b7a4c",
     "version": "f6b7a4c"
-  },
-  {
-    "app": "craft-repo-status-app",
-    "archived_at": "2026-11-15T10:02:30Z",
-    "bundle": {
-      "name": "craft-repo-status-app-b35f491.bundle",
-      "size": 2905016,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-repo-status-app/b35f491/craft-repo-status-app-b35f491.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-repo-status-app/b35f491",
-    "version": "b35f491"
   },
   {
     "app": "winit",
