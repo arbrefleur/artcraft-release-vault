@@ -1,39 +1,99 @@
 [
   {
     "app": "autocraft",
-    "archived_at": "2026-12-17T09:04:59Z",
+    "archived_at": "2026-12-18T08:59:17Z",
     "bundle": {
-      "name": "autocraft-48a5c5e.bundle",
-      "size": 47995067,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/48a5c5e/autocraft-48a5c5e.bundle"
+      "name": "autocraft-1f4e35e.bundle",
+      "size": 51369950,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/1f4e35e/autocraft-1f4e35e.bundle"
     },
     "deb": null,
-    "tag": "source/autocraft/48a5c5e",
-    "version": "48a5c5e"
+    "tag": "source/autocraft/1f4e35e",
+    "version": "1f4e35e"
+  },
+  {
+    "app": "craft-common-actions",
+    "archived_at": "2026-12-18T08:59:17Z",
+    "bundle": {
+      "name": "craft-common-actions-9a8686a.bundle",
+      "size": 6716871,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/9a8686a/craft-common-actions-9a8686a.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-common-actions/9a8686a",
+    "version": "9a8686a"
+  },
+  {
+    "app": "craft-font-index",
+    "archived_at": "2026-12-18T08:59:17Z",
+    "bundle": {
+      "name": "craft-font-index-96acbe2.bundle",
+      "size": 18214845,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-font-index/96acbe2/craft-font-index-96acbe2.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-font-index/96acbe2",
+    "version": "96acbe2"
   },
   {
     "app": "craft-font-mirror",
-    "archived_at": "2026-12-17T09:04:59Z",
+    "archived_at": "2026-12-18T08:59:17Z",
     "bundle": {
-      "name": "craft-font-mirror-54af554.bundle",
-      "size": 17003908,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-font-mirror/54af554/craft-font-mirror-54af554.bundle"
+      "name": "craft-font-mirror-cbe94f9.bundle",
+      "size": 17377124,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-font-mirror/cbe94f9/craft-font-mirror-cbe94f9.bundle"
     },
     "deb": null,
-    "tag": "source/craft-font-mirror/54af554",
-    "version": "54af554"
+    "tag": "source/craft-font-mirror/cbe94f9",
+    "version": "cbe94f9"
   },
   {
     "app": "craft-libs",
-    "archived_at": "2026-12-17T09:04:59Z",
+    "archived_at": "2026-12-18T08:59:17Z",
     "bundle": {
-      "name": "craft-libs-cdd3b8d.bundle",
-      "size": 340945724,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/cdd3b8d/craft-libs-cdd3b8d.bundle"
+      "name": "craft-libs-db01b3b.bundle",
+      "size": 355945924,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/db01b3b/craft-libs-db01b3b.bundle"
     },
     "deb": null,
-    "tag": "source/craft-libs/cdd3b8d",
-    "version": "cdd3b8d"
+    "tag": "source/craft-libs/db01b3b",
+    "version": "db01b3b"
+  },
+  {
+    "app": "craft-wiki",
+    "archived_at": "2026-12-18T08:59:17Z",
+    "bundle": {
+      "name": "craft-wiki-ced8103.bundle",
+      "size": 80827205,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-wiki/ced8103/craft-wiki-ced8103.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-wiki/ced8103",
+    "version": "ced8103"
+  },
+  {
+    "app": "loopcraft",
+    "archived_at": "2026-12-18T08:59:17Z",
+    "bundle": {
+      "name": "loopcraft-05aad58.bundle",
+      "size": 44236793,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/loopcraft/05aad58/loopcraft-05aad58.bundle"
+    },
+    "deb": null,
+    "tag": "source/loopcraft/05aad58",
+    "version": "05aad58"
+  },
+  {
+    "app": "stencilcraft",
+    "archived_at": "2026-12-18T08:59:17Z",
+    "bundle": {
+      "name": "stencilcraft-9fc5781.bundle",
+      "size": 16050453,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/stencilcraft/9fc5781/stencilcraft-9fc5781.bundle"
+    },
+    "deb": null,
+    "tag": "source/stencilcraft/9fc5781",
+    "version": "9fc5781"
   },
   {
     "app": "craft-repo-status-app",
@@ -74,18 +134,6 @@
     },
     "tag": "source/fontcraft/v0.1.0",
     "version": "v0.1.0"
-  },
-  {
-    "app": "loopcraft",
-    "archived_at": "2026-12-17T09:04:59Z",
-    "bundle": {
-      "name": "loopcraft-308cbd3.bundle",
-      "size": 43987596,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/loopcraft/308cbd3/loopcraft-308cbd3.bundle"
-    },
-    "deb": null,
-    "tag": "source/loopcraft/308cbd3",
-    "version": "308cbd3"
   },
   {
     "app": "texturecraft",
@@ -132,18 +180,6 @@
     "version": "beb89ae"
   },
   {
-    "app": "craft-wiki",
-    "archived_at": "2026-12-16T13:50:43Z",
-    "bundle": {
-      "name": "craft-wiki-b644a0c.bundle",
-      "size": 80032416,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-wiki/b644a0c/craft-wiki-b644a0c.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-wiki/b644a0c",
-    "version": "b644a0c"
-  },
-  {
     "app": "fontcraft",
     "archived_at": "2026-12-16T13:50:43Z",
     "bundle": {
@@ -154,18 +190,6 @@
     "deb": null,
     "tag": "source/fontcraft/e7cd07b",
     "version": "e7cd07b"
-  },
-  {
-    "app": "stencilcraft",
-    "archived_at": "2026-12-16T13:50:43Z",
-    "bundle": {
-      "name": "stencilcraft-a775d06.bundle",
-      "size": 13764417,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/stencilcraft/a775d06/stencilcraft-a775d06.bundle"
-    },
-    "deb": null,
-    "tag": "source/stencilcraft/a775d06",
-    "version": "a775d06"
   },
   {
     "app": "tokencraft",
@@ -222,18 +246,6 @@
     },
     "tag": "source/figcraft/v0.21.0",
     "version": "v0.21.0"
-  },
-  {
-    "app": "craft-common-actions",
-    "archived_at": "2026-12-14T20:24:48Z",
-    "bundle": {
-      "name": "craft-common-actions-ab33d09.bundle",
-      "size": 7381388,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/ab33d09/craft-common-actions-ab33d09.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-common-actions/ab33d09",
-    "version": "ab33d09"
   },
   {
     "app": "craft-fonts",
@@ -430,18 +442,6 @@
     },
     "tag": "source/materialcraft/v0.5.0",
     "version": "v0.5.0"
-  },
-  {
-    "app": "craft-font-index",
-    "archived_at": "2026-12-05T11:19:18Z",
-    "bundle": {
-      "name": "craft-font-index-3f2bc24.bundle",
-      "size": 4193758,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-font-index/3f2bc24/craft-font-index-3f2bc24.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-font-index/3f2bc24",
-    "version": "3f2bc24"
   },
   {
     "app": "acadrust",
