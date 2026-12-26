@@ -1,27 +1,67 @@
 [
   {
     "app": "autocraft",
-    "archived_at": "2026-12-24T09:38:37Z",
+    "archived_at": "2026-12-25T09:40:48Z",
     "bundle": {
-      "name": "autocraft-09739d0.bundle",
-      "size": 56168748,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/09739d0/autocraft-09739d0.bundle"
+      "name": "autocraft-8b82fc9.bundle",
+      "size": 56816207,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/8b82fc9/autocraft-8b82fc9.bundle"
     },
     "deb": null,
-    "tag": "source/autocraft/09739d0",
-    "version": "09739d0"
+    "tag": "source/autocraft/8b82fc9",
+    "version": "8b82fc9"
   },
   {
     "app": "boxcraft",
-    "archived_at": "2026-12-24T09:38:37Z",
+    "archived_at": "2026-12-25T09:40:48Z",
     "bundle": {
-      "name": "boxcraft-e3b3b4e.bundle",
-      "size": 24320030,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/boxcraft/e3b3b4e/boxcraft-e3b3b4e.bundle"
+      "name": "boxcraft-05384a8.bundle",
+      "size": 22411927,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/boxcraft/05384a8/boxcraft-05384a8.bundle"
     },
     "deb": null,
-    "tag": "source/boxcraft/e3b3b4e",
-    "version": "e3b3b4e"
+    "tag": "source/boxcraft/05384a8",
+    "version": "05384a8"
+  },
+  {
+    "app": "craft-common-actions",
+    "archived_at": "2026-12-25T09:40:48Z",
+    "bundle": {
+      "name": "craft-common-actions-8d86be4.bundle",
+      "size": 7241302,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/8d86be4/craft-common-actions-8d86be4.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-common-actions/8d86be4",
+    "version": "8d86be4"
+  },
+  {
+    "app": "craft-launcher",
+    "archived_at": "2026-12-25T09:40:48Z",
+    "bundle": {
+      "name": "craft-launcher-1bd3896.bundle",
+      "size": 52245362,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.21.3/craft-launcher-1bd3896.bundle"
+    },
+    "deb": {
+      "name": "artcraft-launcher-0.21.3-linux-x86_64.deb",
+      "size": 26929326,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.21.3/artcraft-launcher-0.21.3-linux-x86_64.deb"
+    },
+    "tag": "source/craft-launcher/v0.21.3",
+    "version": "v0.21.3"
+  },
+  {
+    "app": "craft-libs",
+    "archived_at": "2026-12-25T09:40:48Z",
+    "bundle": {
+      "name": "craft-libs-2490dbd.bundle",
+      "size": 393936079,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/2490dbd/craft-libs-2490dbd.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-libs/2490dbd",
+    "version": "2490dbd"
   },
   {
     "app": "craft-ai-integrations",
@@ -36,18 +76,6 @@
     "version": "248976d"
   },
   {
-    "app": "craft-common-actions",
-    "archived_at": "2026-12-24T09:38:37Z",
-    "bundle": {
-      "name": "craft-common-actions-ba64bd0.bundle",
-      "size": 7213727,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/ba64bd0/craft-common-actions-ba64bd0.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-common-actions/ba64bd0",
-    "version": "ba64bd0"
-  },
-  {
     "app": "craft-fonts",
     "archived_at": "2026-12-24T09:38:37Z",
     "bundle": {
@@ -58,18 +86,6 @@
     "deb": null,
     "tag": "source/craft-fonts/0979481",
     "version": "0979481"
-  },
-  {
-    "app": "craft-libs",
-    "archived_at": "2026-12-24T09:38:37Z",
-    "bundle": {
-      "name": "craft-libs-a95920a.bundle",
-      "size": 387167254,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/a95920a/craft-libs-a95920a.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-libs/a95920a",
-    "version": "a95920a"
   },
   {
     "app": "lightcraft",
@@ -134,22 +150,6 @@
     "deb": null,
     "tag": "source/craft-contrib/d645751",
     "version": "d645751"
-  },
-  {
-    "app": "craft-launcher",
-    "archived_at": "2026-12-23T09:18:59Z",
-    "bundle": {
-      "name": "craft-launcher-ad0fd3a.bundle",
-      "size": 50618281,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.21.2/craft-launcher-ad0fd3a.bundle"
-    },
-    "deb": {
-      "name": "artcraft-launcher-0.21.2-linux-x86_64.deb",
-      "size": 25588120,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-launcher/v0.21.2/artcraft-launcher-0.21.2-linux-x86_64.deb"
-    },
-    "tag": "source/craft-launcher/v0.21.2",
-    "version": "v0.21.2"
   },
   {
     "app": "craft-wiki",
