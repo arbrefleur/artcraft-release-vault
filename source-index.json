@@ -1,15 +1,99 @@
 [
   {
     "app": "autocraft",
-    "archived_at": "2026-12-26T09:13:33Z",
+    "archived_at": "2026-12-27T09:37:27Z",
     "bundle": {
-      "name": "autocraft-45f895a.bundle",
-      "size": 54299370,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/45f895a/autocraft-45f895a.bundle"
+      "name": "autocraft-c0ab22f.bundle",
+      "size": 55241449,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/autocraft/c0ab22f/autocraft-c0ab22f.bundle"
     },
     "deb": null,
-    "tag": "source/autocraft/45f895a",
-    "version": "45f895a"
+    "tag": "source/autocraft/c0ab22f",
+    "version": "c0ab22f"
+  },
+  {
+    "app": "craft-common-actions",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "craft-common-actions-f609ae6.bundle",
+      "size": 7492247,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/f609ae6/craft-common-actions-f609ae6.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-common-actions/f609ae6",
+    "version": "f609ae6"
+  },
+  {
+    "app": "craft-libs",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "craft-libs-7f108f2.bundle",
+      "size": 415140107,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/7f108f2/craft-libs-7f108f2.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-libs/7f108f2",
+    "version": "7f108f2"
+  },
+  {
+    "app": "craft-wiki",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "craft-wiki-0d3d077.bundle",
+      "size": 99164477,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-wiki/0d3d077/craft-wiki-0d3d077.bundle"
+    },
+    "deb": null,
+    "tag": "source/craft-wiki/0d3d077",
+    "version": "0d3d077"
+  },
+  {
+    "app": "loopcraft",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "loopcraft-5cde9ed.bundle",
+      "size": 53073390,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/loopcraft/5cde9ed/loopcraft-5cde9ed.bundle"
+    },
+    "deb": null,
+    "tag": "source/loopcraft/5cde9ed",
+    "version": "5cde9ed"
+  },
+  {
+    "app": "tokencraft",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "tokencraft-83f462e.bundle",
+      "size": 75234067,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/tokencraft/83f462e/tokencraft-83f462e.bundle"
+    },
+    "deb": null,
+    "tag": "source/tokencraft/83f462e",
+    "version": "83f462e"
+  },
+  {
+    "app": "wgpu",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "wgpu-c963b26.bundle",
+      "size": 90998764,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/wgpu/c963b26/wgpu-c963b26.bundle"
+    },
+    "deb": null,
+    "tag": "source/wgpu/c963b26",
+    "version": "c963b26"
+  },
+  {
+    "app": "winprint.rs",
+    "archived_at": "2026-12-27T09:37:27Z",
+    "bundle": {
+      "name": "winprint.rs-37c6f0a.bundle",
+      "size": 17187086,
+      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/winprint.rs/37c6f0a/winprint.rs-37c6f0a.bundle"
+    },
+    "deb": null,
+    "tag": "source/winprint.rs/37c6f0a",
+    "version": "37c6f0a"
   },
   {
     "app": "boxcraft",
@@ -24,18 +108,6 @@
     "version": "3821c19"
   },
   {
-    "app": "craft-common-actions",
-    "archived_at": "2026-12-26T09:13:33Z",
-    "bundle": {
-      "name": "craft-common-actions-95c0b22.bundle",
-      "size": 7545140,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-common-actions/95c0b22/craft-common-actions-95c0b22.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-common-actions/95c0b22",
-    "version": "95c0b22"
-  },
-  {
     "app": "craft-contrib",
     "archived_at": "2026-12-26T09:13:33Z",
     "bundle": {
@@ -46,18 +118,6 @@
     "deb": null,
     "tag": "source/craft-contrib/caec64a",
     "version": "caec64a"
-  },
-  {
-    "app": "craft-libs",
-    "archived_at": "2026-12-26T09:13:33Z",
-    "bundle": {
-      "name": "craft-libs-3c9d845.bundle",
-      "size": 412492700,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-libs/3c9d845/craft-libs-3c9d845.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-libs/3c9d845",
-    "version": "3c9d845"
   },
   {
     "app": "deckcraft",
@@ -74,18 +134,6 @@
     },
     "tag": "source/deckcraft/v0.21.0",
     "version": "v0.21.0"
-  },
-  {
-    "app": "loopcraft",
-    "archived_at": "2026-12-26T09:13:33Z",
-    "bundle": {
-      "name": "loopcraft-fdfc86c.bundle",
-      "size": 52343896,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/loopcraft/fdfc86c/loopcraft-fdfc86c.bundle"
-    },
-    "deb": null,
-    "tag": "source/loopcraft/fdfc86c",
-    "version": "fdfc86c"
   },
   {
     "app": "craft-launcher",
@@ -144,18 +192,6 @@
     "version": "v0.24.0"
   },
   {
-    "app": "tokencraft",
-    "archived_at": "2026-12-24T09:38:37Z",
-    "bundle": {
-      "name": "tokencraft-bd354bc.bundle",
-      "size": 75194144,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/tokencraft/bd354bc/tokencraft-bd354bc.bundle"
-    },
-    "deb": null,
-    "tag": "source/tokencraft/bd354bc",
-    "version": "bd354bc"
-  },
-  {
     "app": "winit",
     "archived_at": "2026-12-24T09:38:37Z",
     "bundle": {
@@ -166,18 +202,6 @@
     "deb": null,
     "tag": "source/winit/d628ea8",
     "version": "d628ea8"
-  },
-  {
-    "app": "craft-wiki",
-    "archived_at": "2026-12-23T09:18:59Z",
-    "bundle": {
-      "name": "craft-wiki-9458864.bundle",
-      "size": 81047271,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/craft-wiki/9458864/craft-wiki-9458864.bundle"
-    },
-    "deb": null,
-    "tag": "source/craft-wiki/9458864",
-    "version": "9458864"
   },
   {
     "app": "fontcraft",
@@ -210,18 +234,6 @@
     },
     "tag": "source/stencilcraft/v0.1.1",
     "version": "v0.1.1"
-  },
-  {
-    "app": "winprint.rs",
-    "archived_at": "2026-12-23T09:18:59Z",
-    "bundle": {
-      "name": "winprint.rs-bedb1ab.bundle",
-      "size": 17158184,
-      "url": "https://github.com/arbrefleur/artcraft-release-vault/releases/download/source/winprint.rs/bedb1ab/winprint.rs-bedb1ab.bundle"
-    },
-    "deb": null,
-    "tag": "source/winprint.rs/bedb1ab",
-    "version": "bedb1ab"
   },
   {
     "app": "wordcraft",
